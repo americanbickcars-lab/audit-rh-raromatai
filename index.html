@@ -1,0 +1,521 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Audit RH Raromatai — Audit RH et assistance administrative à distance</title>
+<meta name="description" content="Audit RH Raromatai : audit RH, paie, recrutement, trésorerie et assistance administrative à distance pour les entreprises de Polynésie française.">
+<link rel="icon" href="tiare.svg">
+
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap">
+<style>
+body{margin:0;font-family:Inter,system-ui,sans-serif;color:#1B2A2F;background:#FFFFFF}
+a{color:#0B7F7A}a:hover{color:#062F3A}
+h1,h2,h3{font-family:Outfit,Inter,sans-serif}
+input,textarea{font:inherit}
+@keyframes bob{0%,100%{transform:translateY(0) rotate(-1deg)}50%{transform:translateY(-14px) rotate(1deg)}}
+@keyframes spin{from{transform:rotate(0)}to{transform:rotate(360deg)}}
+@keyframes drift{0%,100%{transform:translate(0,0)}50%{transform:translate(18px,-22px)}}
+@keyframes marquee{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+@keyframes pulse{0%{box-shadow:0 0 0 0 rgba(255,182,39,.7)}70%{box-shadow:0 0 0 18px rgba(255,182,39,0)}100%{box-shadow:0 0 0 0 rgba(255,182,39,0)}}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:none}}
+@keyframes wave{from{transform:translateX(0)}to{transform:translateX(-50%)}}
+.bob{animation:bob 4s ease-in-out infinite}
+.spin{animation:spin 18s linear infinite}
+.drift{animation:drift 9s ease-in-out infinite}
+.marquee{animation:marquee 28s linear infinite}
+.pulse{animation:pulse 2.2s infinite}
+.rise{animation:rise .9s ease-out both}
+.wave{animation:wave 14s linear infinite}
+.lift{transition:transform .25s ease, box-shadow .25s ease}
+.lift:hover{transform:translateY(-8px) rotate(-.6deg);box-shadow:0 18px 40px rgba(6,47,58,.18)}
+.btn{transition:transform .2s ease, filter .2s ease}
+.btn:hover{transform:scale(1.05);filter:brightness(1.08)}
+@media (prefers-reduced-motion: reduce){.bob,.spin,.drift,.marquee,.pulse,.rise,.wave{animation:none}.lift:hover,.btn:hover{transform:none}}
+
+</style>
+
+</head>
+<body>
+<div id="app"></div>
+<audio id="musique" src="musique.m4a" loop preload="none"></audio>
+<template id="tpl">
+
+<div style="width: 100%; background: #FFFFFF">
+
+<header style="background: #FFFFFF; border-bottom: 4px solid #FFB627">
+<div style="max-width: 1160px; margin: 0 auto; padding: 18px 24px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="#accueil" style="display: flex; align-items: center; gap: 12px; text-decoration: none; color: #062F3A">
+<span style="width: 44px; height: 44px; border-radius: 50%; background: #C8102E; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px">R</span>
+<span style="display: flex; flex-direction: column"><span style="font-family: Outfit, sans-serif; font-weight: 700; font-size: 22px; line-height: 1.1">Audit RH Raromatai</span><span style="font-size: 13px; color: #4A5A5F">RH, administratif &amp; trésorerie</span></span>
+</a>
+<nav style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px; font-size: 15px; font-weight: 500">
+<a href="#services" style="text-decoration: none; color: #1B2A2F">Services</a>
+<a href="#methode" style="text-decoration: none; color: #1B2A2F">Comment ça marche</a>
+<a href="#tarifs" style="text-decoration: none; color: #1B2A2F">Tarifs</a>
+<a href="#modeles" style="text-decoration: none; color: #1B2A2F">Modèles RH</a>
+<a href="#securite" style="text-decoration: none; color: #1B2A2F">Santé &amp; sécurité</a>
+<a href="#formations" style="text-decoration: none; color: #1B2A2F">Formations</a>
+<a href="#test" style="text-decoration: none; color: #1B2A2F">Test gratuit</a>
+<a href="#contact" style="text-decoration: none; background: #C9401A; color: #FFFFFF; padding: 12px 22px; border-radius: 999px; font-weight: 600">Demander un devis</a>
+</nav>
+</div>
+</header>
+
+<section id="accueil" style="background: #062F3A; color: #FFFFFF; position: relative; overflow: hidden">
+<div aria-hidden="true" class="drift" style="position: absolute; right: -120px; top: -120px; width: 520px; height: 520px; border-radius: 50%; background: #0B7F7A; opacity: 0.35"></div><div class="spin" aria-hidden="true" style="position: absolute; left: 46%; top: 40px; width: 70px; height: 70px"><svg aria-hidden="true" viewBox="0 0 100 100" style="position: absolute; width: 70px; height: 70px; left: 0; top: 0"><g fill="#C8102E"><ellipse cx="50" cy="24" rx="17" ry="24"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(72 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(144 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(216 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#FFB627"/></svg></div><div class="spin" aria-hidden="true" style="position: absolute; left: 6%; top: 62%; width: 44px; height: 44px; opacity: .8"><svg aria-hidden="true" viewBox="0 0 100 100" style="position: absolute; width: 44px; height: 44px; left: 0; top: 0"><g fill="#FFFFFF"><ellipse cx="50" cy="24" rx="17" ry="24"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(72 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(144 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(216 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#FFB627"/></svg></div><div class="spin" aria-hidden="true" style="position: absolute; right: 4%; bottom: 120px; width: 56px; height: 56px"><svg aria-hidden="true" viewBox="0 0 100 100" style="position: absolute; width: 56px; height: 56px; left: 0; top: 0"><g fill="#FFB627"><ellipse cx="50" cy="24" rx="17" ry="24"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(72 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(144 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(216 50 50)"/><ellipse cx="50" cy="24" rx="17" ry="24" transform="rotate(288 50 50)"/></g><circle cx="50" cy="50" r="9" fill="#FFB627"/></svg></div>
+<div aria-hidden="true" class="drift" style="position: absolute; left: -80px; bottom: -160px; width: 360px; height: 360px; border-radius: 50%; background: #FFB627; opacity: 0.18"></div>
+<div style="position: relative; max-width: 1160px; margin: 0 auto; padding: 80px 24px 72px; display: flex; flex-wrap: wrap; gap: 40px; align-items: center">
+<div style="flex: 999 1 540px; min-width: 0; display: flex; flex-direction: column; gap: 24px">
+<p style="margin: 0; align-self: flex-start; background: #FFB627; color: #062F3A; padding: 8px 16px; border-radius: 999px; font-size: 14px; font-weight: 700; letter-spacing: 0.04em">Îles Sous-le-Vent · Toute la Polynésie · À distance</p>
+<h1 class="rise" style="margin: 0; font-size: 66px; line-height: 1.04; font-weight: 800">Votre service RH et administratif, <span style="color: #FFB627">sans l'embaucher.</span></h1>
+<p style="margin: 0; font-size: 19px; line-height: 1.6; color: #D5ECEB; max-width: 600px">J'accompagne les TPE et PME de Polynésie : audit RH, paie, recrutement, administratif et suivi de trésorerie. Vous vous concentrez sur votre métier, je m'occupe du reste.</p>
+<div style="display: flex; flex-wrap: wrap; gap: 12px">
+<a href="#contact" class="btn pulse" style="text-decoration: none; background: #C9401A; color: #FFFFFF; padding: 16px 28px; border-radius: 999px; font-weight: 700">Réserver un échange gratuit</a>
+<a href="#modeles" class="btn" style="text-decoration: none; background: #FFFFFF; color: #062F3A; padding: 16px 28px; border-radius: 999px; font-weight: 700">Voir les modèles RH</a>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 10px 20px; margin-top: 8px">
+<sc-for list="{{gains}}" as="g">
+<div style="display: flex; gap: 10px; align-items: flex-start; font-size: 15.5px; line-height: 1.5; color: #FFFFFF"><span style="flex: none; width: 24px; height: 24px; border-radius: 50%; background: #FFB627; color: #062F3A; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 13px">✓</span><span>{{g}}</span></div>
+</sc-for>
+</div>
+</div>
+<div style="flex: 1 1 300px; min-width: 0; display: flex; justify-content: center">
+<div style="position: relative; width: 340px; max-width: 100%; aspect-ratio: 3 / 4; border-radius: 200px 200px 32px 32px; background: #FFF3E3; display: flex; align-items: flex-end; justify-content: center; overflow: hidden; border: 6px solid #FFB627">
+<img class="bob" src="tiare.svg" alt="Tiare, la mascotte d'Audit RH Raromatai" style="width: 92%; height: auto; display: block">
+</div>
+</div>
+</div>
+<div aria-hidden="true" style="overflow: hidden; height: 60px; position: relative"><div class="wave" style="display: flex; width: 200%"><svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="display: block; width: 50%; height: 60px"><path d="M0 40 C240 90 480 0 720 40 C960 80 1200 0 1440 40 L1440 80 L0 80 Z" fill="#FFF3E3"></path></svg><svg viewBox="0 0 1440 80" preserveAspectRatio="none" style="display: block; width: 50%; height: 60px"><path d="M0 40 C240 90 480 0 720 40 C960 80 1200 0 1440 40 L1440 80 L0 80 Z" fill="#FFF3E3"></path></svg></div></div>
+</section>
+<div aria-label="Nos services" style="background: #FFB627; overflow: hidden; padding: 16px 0; border-top: 3px solid #062F3A; border-bottom: 3px solid #062F3A">
+<div class="marquee" style="display: flex; width: max-content"><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Audit RH</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Paie Silae · ACD · Sage</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Recrutement clé en main</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Suivi de trésorerie</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Plannings & horaires</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Modèles RH dès 2 500 XPF / mois</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Cours Excel &amp; budgets</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Audit RH</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Paie Silae · ACD · Sage</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Recrutement clé en main</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Suivi de trésorerie</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Plannings & horaires</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Modèles RH dès 2 500 XPF / mois</span><span style="color: #C8102E; font-size: 22px">✿</span><span style="white-space: nowrap; padding: 0 26px; font-family: Outfit, sans-serif; font-weight: 800; font-size: 22px; color: #062F3A">Cours Excel &amp; budgets</span><span style="color: #C8102E; font-size: 22px">✿</span></div>
+</div>
+<section style="background: #FFF3E3">
+<div style="max-width: 1160px; margin: 0 auto; padding: 48px 24px 8px; display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 20px">
+<div class="lift" style="background: #062F3A; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: Outfit, sans-serif; font-size: 54px; font-weight: 800; color: #FFB627; line-height: 1">21</span><span style="font-size: 16px">modèles RH et gestion prêts à remplir</span></div>
+<div class="lift" style="background: #C8102E; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: Outfit, sans-serif; font-size: 54px; font-weight: 800; line-height: 1">6</span><span style="font-size: 16px">services pour votre entreprise</span></div>
+<div class="lift" style="background: #0B7F7A; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: Outfit, sans-serif; font-size: 54px; font-weight: 800; line-height: 1">100 %</span><span style="font-size: 16px">à distance, dans toutes les îles</span></div>
+<div class="lift" style="background: #C9401A; color: #FFFFFF; border-radius: 22px; padding: 26px; display: flex; flex-direction: column; gap: 4px"><span style="font-family: Outfit, sans-serif; font-size: 54px; font-weight: 800; line-height: 1">30 min</span><span style="font-size: 16px">d'échange offert pour démarrer</span></div>
+</div>
+</section>
+
+<section id="services" style="background: #FFF3E3">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 680px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Services</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #062F3A">Un appui sur mesure, à la mission ou au mois</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px">
+<sc-for list="{{services}}" as="s">
+<div class="lift" style="border-radius: 20px; padding: 28px; display: flex; flex-direction: column; gap: 14px; background: #FFFFFF; border-top: 6px solid {{s.color}}">
+<span style="width: 52px; height: 52px; border-radius: 50%; background: {{s.color}}; color: #FFFFFF; display: flex; align-items: center; justify-content: center; font-family: Outfit, sans-serif; font-weight: 800; font-size: 20px">{{s.n}}</span>
+<h3 style="margin: 0; font-size: 22px; color: #062F3A">{{s.titre}}</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5A5F">{{s.texte}}</p>
+</div>
+</sc-for>
+</div>
+<div style="background: #FFFFFF; border: 2px dashed #C9401A; border-radius: 18px; padding: 24px 28px; display: flex; flex-wrap: wrap; gap: 8px 16px; align-items: baseline">
+<strong style="font-size: 16px; color: #C9401A">Ce que je ne fais pas :</strong>
+<span style="flex: 1 1 400px; font-size: 15.5px; line-height: 1.6; color: #1B2A2F">la tenue de la comptabilité, les bilans et le conseil juridique, réservés aux professions réglementées. Je travaille en lien avec votre expert-comptable et lui transmets des dossiers propres et complets.</span>
+</div>
+</div>
+</section>
+
+<section id="methode" style="background: #0B7F7A; color: #FFFFFF; clip-path: polygon(0 4%, 100% 0, 100% 96%, 0 100%); padding: 24px 0">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB627">Comment ça marche</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #FFFFFF">Simple, à distance, sans engagement long</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 24px">
+<sc-for list="{{etapes}}" as="e">
+<div style="display: flex; flex-direction: column; gap: 10px">
+<span style="font-family: Outfit, sans-serif; font-size: 56px; font-weight: 800; color: #FFB627; line-height: 1">{{e.n}}</span>
+<h3 style="margin: 0; font-size: 20px; color: #FFFFFF">{{e.titre}}</h3>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #E3F3F2">{{e.texte}}</p>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section style="background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Pourquoi Audit RH Raromatai</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #062F3A">Raromatai, ce sont nos Îles Sous-le-Vent. Je travaille d'ici, pour vous.</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A5A5F">Une expérience de terrain en ressources humaines, droit social et finance au sein d'une entreprise du BTP en Polynésie. Je connais vos contraintes, vos interlocuteurs locaux et la réalité des petites structures.</p>
+</div>
+<div style="flex: 1 1 420px; min-width: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(190px, 1fr)); gap: 16px">
+<sc-for list="{{atouts}}" as="a">
+<div class="lift" style="background: #FFF3E3; border-radius: 18px; padding: 22px; display: flex; flex-direction: column; gap: 6px; border-left: 6px solid #FFB627">
+<strong style="font-size: 17px; color: #062F3A">{{a.titre}}</strong>
+<span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">{{a.texte}}</span>
+</div>
+</sc-for>
+</div>
+</div>
+</section>
+
+<section id="tarifs" style="background: #062F3A; color: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 40px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB627">Tarifs</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #FFFFFF">Trois façons de travailler ensemble</h2>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 24px">
+<div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; color: #062F3A">À la mission</h3>
+<p style="margin: 0; font-family: Outfit, sans-serif; font-size: 30px; font-weight: 700">Sur devis</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5A5F">Pour un besoin ponctuel : un audit RH, un recrutement, un dossier du personnel à remettre à jour, un tableau de trésorerie à mettre en place.</p>
+</div>
+<div class="lift" style="background: #FFB627; color: #062F3A; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px">Forfait mensuel</h3>
+<p style="margin: 0; font-family: Outfit, sans-serif; font-size: 30px; font-weight: 700">à partir de 20 000 XPF / mois</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #062F3A">Un volume d'heures fixe chaque mois pour la gestion du personnel, les éléments de paie, le suivi de trésorerie et un point mensuel.</p>
+</div>
+<div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 22px; padding: 32px; display: flex; flex-direction: column; gap: 12px">
+<h3 style="margin: 0; font-size: 22px; color: #062F3A">Sur mesure</h3>
+<p style="margin: 0; font-family: Outfit, sans-serif; font-size: 30px; font-weight: 700">Sur devis</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #4A5A5F">Pour un projet plus large : réorganisation administrative, création de procédures, accompagnement pendant une période chargée.</p>
+</div>
+</div>
+</div>
+</section>
+
+<section id="modeles" style="background: #FFF3E3">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 460px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Abonnement</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #062F3A">La base de modèles RH et gestion pour la Polynésie</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A5A5F">Près de 40 contrats, courriers, plannings, budgets, cours Excel et tableaux de gestion prêts à remplir (Word et Excel), adaptés à la Polynésie française : Code du travail local, TVA à 5, 13 et 16 %. Chaque modèle contient des encadrés « À vérifier » pour éviter les erreurs courantes.</p>
+<div role="tablist" aria-label="Catégories de modèles" style="display: flex; flex-wrap: wrap; gap: 8px; border-bottom: 3px solid #C9401A">
+<button type="button" role="tab" aria-selected="{{tabRh.selected}}" onClick="{{tabRh.pick}}" style="{{tabRh.style}}">Ressources humaines</button>
+<button type="button" role="tab" aria-selected="{{tabGe.selected}}" onClick="{{tabGe.pick}}" style="{{tabGe.style}}">Gestion d'entreprise</button>
+<button type="button" role="tab" aria-selected="{{tabSe.selected}}" onClick="{{tabSe.pick}}" style="{{tabSe.style}}">Santé &amp; sécurité</button>
+<button type="button" role="tab" aria-selected="{{tabEx.selected}}" onClick="{{tabEx.pick}}" style="{{tabEx.style}}">Excel &amp; budgets</button>
+</div>
+<sc-if value="{{showRh}}">
+<div role="tabpanel" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Contrats de travail</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ CDI</span><span>✓ CDD</span><span>✓ CDI de chantier</span><span>✓ Contrat d'extra (hôtellerie)</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Courriers types</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Promesse d'embauche</span><span>✓ Convocation à entretien</span><span>✓ Avertissement</span><span>✓ Rupture de période d'essai</span><span>✓ Certificat de travail</span><span>✓ Attestation employeur</span><span>✓ Solde de tout compte</span><span>✓ Réponse aux congés</span><span>✓ Avenant de CDD</span><span>✓ Lettre de démission</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Plannings et horaires (Excel prêt à l'emploi)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ GPEC : effectif, budget, compétences, habilitations</span><span>✓ Planning hebdomadaire : heures, heures sup., alerte 48 h</span><span>✓ Planning mensuel par postes (matin, nuit, repos, congés…)</span>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{showGe}}">
+<div role="tabpanel" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Documents commerciaux (Excel, calculs automatiques)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Devis</span><span>✓ Bon de livraison</span><span>✓ Facture (TVA 5 / 13 / 16 %)</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Contrats</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Contrat de sous-traitance</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Suivi de trésorerie (Excel)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Journal des entrées et sorties, solde automatique</span><span>✓ Synthèse mois par mois</span><span>✓ Plan de trésorerie prévisionnel 12 mois</span><span>✓ Alerte trésorerie basse</span>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{showSe}}">
+<div role="tabpanel" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">10 quarts d'heure sécurité prêts à animer (avec QCM et corrigé)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Chutes de hauteur</span><span>✓ Équipements de protection</span><span>✓ Port de charges</span><span>✓ Chaleur et soleil</span><span>✓ Risque électrique</span><span>✓ Engins de chantier</span><span>✓ Produits dangereux</span><span>✓ Ordre et propreté</span><span>✓ Que faire en cas d'accident</span><span>✓ Alcool, drogues et sécurité</span>
+</div>
+</div>
+</sc-if>
+<sc-if value="{{showEx}}">
+<div role="tabpanel" style="display: flex; flex-direction: column; gap: 14px">
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Cours Excel pas à pas (8 leçons, exercices corrigés automatiquement)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ SOMME, MOYENNE, MIN, MAX</span><span>✓ Pourcentages et TVA 5 / 13 / 16 %</span><span>✓ Fonction SI</span><span>✓ NB.SI et SOMME.SI</span><span>✓ RECHERCHEV</span><span>✓ Calculs de dates et ancienneté</span><span>✓ Couleurs automatiques</span><span>✓ Raccourcis et erreurs courantes</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Budgets et finances (Excel, calculs automatiques)</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Budget prévisionnel 12 mois avec graphique</span><span>✓ Seuil de rentabilité</span><span>✓ Plan de financement de création</span><span>✓ Tableau d'emprunt</span><span>✓ Budget familial 12 mois</span><span>✓ Prix de vente et marge</span>
+</div>
+<p style="margin: 0; font-size: 15px; font-weight: 600; color: #062F3A">Suivis du quotidien</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 8px 24px; font-size: 15.5px; line-height: 1.5">
+<span>✓ Factures clients et relances (avec modèles de courriers)</span><span>✓ Congés et absences par salarié</span>
+</div>
+</div>
+</sc-if>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #4A5A5F; font-style: italic">Modèles indicatifs à adapter à votre situation et à votre convention collective. Ils ne remplacent pas un conseil juridique, comptable ou fiscal.</p>
+</div>
+<div style="flex: 1 1 320px; min-width: 0; background: #C8102E; color: #FFFFFF; border-radius: 24px; padding: 36px; display: flex; flex-direction: column; gap: 14px">
+<h3 style="margin: 0; font-size: 22px">Accès illimité aux modèles</h3>
+<p style="margin: 0; font-family: Outfit, sans-serif; font-size: 40px; font-weight: 700; line-height: 1.1">2 500 XPF <span style="font-size: 20px; font-weight: 500">/ mois</span></p>
+<p style="margin: 0; font-size: 16px; color: #FFB627; font-weight: 600">soit 21 € / mois · sans engagement</p>
+<p style="margin: 0; font-size: 15px; line-height: 1.6; color: #FFE5E8">Paiement sécurisé par PayPal (21 € prélevés chaque mois, résiliable à tout moment). Sous 24 h ouvrées, vous recevez par e-mail l'accès au dossier des modèles, avec les nouveaux modèles au fil des mois.</p>
+<a href="https://www.paypal.com/webapps/billing/plans/subscribe?plan_id=P-6W0521497M6755720NMSZAOY" target="_blank" rel="noopener" class="btn pulse" style="align-self: flex-start; text-decoration: none; background: #FFFFFF; color: #062F3A; padding: 15px 26px; border-radius: 999px; font-weight: 600">S'abonner avec PayPal</a>
+</div>
+</div>
+</section>
+
+<section id="securite" style="background: #062F3A; color: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 280px; min-width: 0; display: flex; justify-content: center">
+<div style="width: 300px; max-width: 100%; aspect-ratio: 3 / 4; border-radius: 160px 160px 28px 28px; background: #FFF3E3; border: 6px solid #FFB627; display: flex; align-items: flex-end; justify-content: center; overflow: hidden">
+<img class="bob" src="moana.svg" alt="Moana, le référent sécurité d'Audit RH Raromatai" style="width: 92%; height: auto; display: block">
+</div>
+</div>
+<div style="flex: 999 1 560px; min-width: 0; display: flex; flex-direction: column; gap: 20px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB627">Santé &amp; sécurité</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #FFFFFF">Le pack audit social et sécurité, prêt à l'emploi</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #D5ECEB">Conçu pour les entreprises de Polynésie, en particulier le BTP : vérifiez votre conformité, évaluez vos risques et animez la sécurité avec vos équipes. Adapté au Code du travail de la Polynésie française.</p>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px"><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #C9401A"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">Grille d'audit social</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">29 points de contrôle, score automatique par thème : contrats, registres, horaires, paie, sécurité, sous-traitance.</span></div><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #0B7F7A"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">Évaluation des risques (DEvRP)</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">Le « document unique » polynésien en Excel : dangers, cotation, priorités, plan d'action.</span></div><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #C8102E"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">Exemple de PPSPS</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">Un plan particulier de sécurité complet pour un chantier fictif, à adapter au vôtre.</span></div><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #FFB627"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">10 fiches ¼ d'heure sécurité</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">Prêtes à animer, avec QCM, corrigé et émargement : chutes, EPI, charges, chaleur, électricité, engins, produits, rangement, secours, alcool.</span></div><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #0B7F7A"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">Vidéos courtes avec Moana</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">Des animations de 30 à 60 secondes pour lancer vos quarts d'heure sécurité. Bientôt disponibles.</span></div><div class="lift" style="background: #FFFFFF; color: #1B2A2F; border-radius: 20px; padding: 24px; display: flex; flex-direction: column; gap: 8px; border-top: 6px solid #C9401A"><strong style="font-family: Outfit, sans-serif; font-size: 19px; color: #062F3A">Accompagnement sur site ou à distance</strong><span style="font-size: 15px; line-height: 1.55; color: #4A5A5F">Audit social de votre entreprise et aide à la mise à jour de vos documents sécurité, sur devis.</span></div></div>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 16px">
+<span style="font-size: 17px; font-weight: 700; color: #FFB627">Les 10 fiches ¼ d'heure sécurité sont incluses dans l'abonnement à 2 500 XPF / mois</span>
+<a href="#contact" class="btn pulse" style="text-decoration: none; background: #C9401A; color: #FFFFFF; padding: 16px 28px; border-radius: 999px; font-weight: 700">Demander le pack complet</a>
+</div>
+<p style="margin: 0; font-size: 13px; line-height: 1.5; color: #B9D6D4; font-style: italic">Modèles indicatifs à adapter à votre entreprise. Ils ne remplacent pas l'avis d'un préventeur, du coordonnateur SPS, du médecin du travail ou un conseil juridique.</p>
+</div>
+</div>
+</section>
+<section style="background: #FFF3E3">
+<div style="max-width: 1160px; margin: 0 auto; padding: 80px 24px; display: flex; flex-wrap: wrap; gap: 48px; align-items: center">
+<div style="flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; align-items: center; gap: 6px" aria-label="Pyramide des accidents de Bird" role="img">
+<div style="width: 22%; background: #C8102E; color: #FFFFFF; text-align: center; padding: 10px 4px; border-radius: 10px 10px 4px 4px; font-weight: 800">1 grave</div>
+<div style="width: 40%; background: #C9401A; color: #FFFFFF; text-align: center; padding: 10px 4px; border-radius: 4px; font-weight: 700">10 avec arrêt</div>
+<div style="width: 58%; background: #FFB627; color: #062F3A; text-align: center; padding: 10px 4px; border-radius: 4px; font-weight: 700">30 sans arrêt</div>
+<div style="width: 78%; background: #0B7F7A; color: #FFFFFF; text-align: center; padding: 10px 4px; border-radius: 4px; font-weight: 700">600 presque-accidents</div>
+<div style="width: 100%; background: #062F3A; color: #FFFFFF; text-align: center; padding: 12px 4px; border-radius: 4px 4px 10px 10px; font-weight: 700">des milliers de situations dangereuses</div>
+</div>
+<div style="flex: 999 1 480px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Le saviez-vous ?</p>
+<h2 style="margin: 0; font-size: 40px; line-height: 1.1; font-weight: 800; color: #062F3A">Un accident grave n'arrive jamais par hasard</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A5A5F">Selon les études de Frank Bird (1969), derrière chaque accident grave se cachent des dizaines d'accidents légers et des centaines de presque-accidents. En corrigeant les petits écarts du quotidien (un casque oublié, un garde-corps manquant, une échelle mal calée), on fait baisser les accidents graves.</p>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #062F3A; font-weight: 600">C'est exactement ce que permettent les quarts d'heure sécurité, l'évaluation des risques et l'audit de votre entreprise.</p>
+<a href="#test" class="btn" style="align-self: flex-start; text-decoration: none; background: #C9401A; color: #FFFFFF; padding: 15px 26px; border-radius: 999px; font-weight: 700">Faire le test gratuit</a>
+</div>
+</div>
+</section>
+<section id="formations" style="background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px; max-width: 760px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Formations</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #062F3A">Formez vos équipes, sur site ou à distance</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A5A5F">Des formations concrètes, avec exercices sur vos situations réelles, QCM d'évaluation et attestation. Dans toutes les îles.</p>
+</div>
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 22px"><div class="lift" style="background: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #C9401A">
+<h3 style="margin: 0; font-size: 21px; color: #062F3A">Animateur sécurité — quart d'heure sécurité</h3>
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #C9401A">14 h (2 jours)</p>
+<p style="margin: 0; font-size: 14px; color: #4A5A5F"><strong>Public :</strong> Chefs de chantier, chefs d'équipe, référents</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #1B2A2F">Préparer et animer un quart d'heure sécurité, faire participer le groupe, tracer les animations et suivre les actions.</p>
+</div><div class="lift" style="background: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #0B7F7A">
+<h3 style="margin: 0; font-size: 21px; color: #062F3A">Évaluation des risques professionnels</h3>
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #0B7F7A">14 h (2 jours)</p>
+<p style="margin: 0; font-size: 14px; color: #4A5A5F"><strong>Public :</strong> Dirigeants, RH, encadrants, représentants du personnel</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #1B2A2F">Identifier les dangers, coter les risques, construire et tenir à jour votre DEvRP et son plan d'action.</p>
+</div><div class="lift" style="background: #FFFFFF; border-radius: 22px; padding: 28px; display: flex; flex-direction: column; gap: 10px; border-top: 6px solid #C8102E">
+<h3 style="margin: 0; font-size: 21px; color: #062F3A">Audit social sur mesure</h3>
+<p style="margin: 0; font-size: 14px; font-weight: 700; color: #C8102E">1 à 3 jours selon l'effectif</p>
+<p style="margin: 0; font-size: 14px; color: #4A5A5F"><strong>Public :</strong> Dirigeants de TPE et PME</p>
+<p style="margin: 0; font-size: 15.5px; line-height: 1.6; color: #1B2A2F">Contrôle de vos contrats, registres, horaires, paie et sécurité, avec un rapport clair et un plan d'action priorisé.</p>
+</div></div>
+<a href="#contact" class="btn" style="align-self: flex-start; text-decoration: none; background: #062F3A; color: #FFFFFF; padding: 15px 26px; border-radius: 999px; font-weight: 700">Demander un devis de formation</a>
+</div>
+</section>
+<section id="test" style="background: #0B7F7A; color: #FFFFFF">
+<div style="max-width: 900px; margin: 0 auto; padding: 88px 24px; display: flex; flex-direction: column; gap: 22px">
+<p style="margin: 0; font-size: 14px; font-weight: 700; letter-spacing: 0.08em; text-transform: uppercase; color: #FFB627">Test gratuit · 2 minutes</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #FFFFFF">Votre entreprise est-elle en règle ?</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.6; color: #E3F3F2">Répondez par oui ou par non. Votre score s'affiche à la fin. Rien n'est enregistré.</p>
+<div style="display: flex; flex-direction: column; gap: 12px">
+<sc-for list="{{quiz}}" as="q">
+<div style="background: #FFFFFF; color: #1B2A2F; border-radius: 16px; padding: 16px 18px; display: flex; flex-wrap: wrap; gap: 12px; align-items: center; justify-content: space-between">
+<span style="flex: 1 1 380px; font-size: 16px; line-height: 1.45"><strong>{{q.n}}.</strong> {{q.t}}</span>
+<span style="display: flex; gap: 8px">
+<button type="button" onClick="{{q.yes}}" aria-pressed="{{q.yesPressed}}" style="{{q.yesStyle}}">Oui</button>
+<button type="button" onClick="{{q.no}}" aria-pressed="{{q.noPressed}}" style="{{q.noStyle}}">Non</button>
+</span>
+</div>
+</sc-for>
+</div>
+<sc-if value="{{quizDone}}">
+<div style="background: #FFF3E3; color: #062F3A; border-radius: 20px; padding: 26px; display: flex; flex-direction: column; gap: 10px; border-left: 8px solid {{quizColor}}">
+<strong style="font-family: Outfit, sans-serif; font-size: 30px">Votre score : {{quizScore}} / 10</strong>
+<span style="font-size: 17px; line-height: 1.6">{{quizMsg}}</span>
+<a href="#contact" class="btn pulse" style="align-self: flex-start; text-decoration: none; background: #C9401A; color: #FFFFFF; padding: 15px 26px; border-radius: 999px; font-weight: 700">Réserver mon échange gratuit</a>
+</div>
+</sc-if>
+<sc-if value="{{quizNotDone}}">
+<p style="margin: 0; font-size: 15px; color: #E3F3F2">Questions répondues : {{quizCount}} / 10</p>
+</sc-if>
+<p style="margin: 0; font-size: 13px; color: #CDE8E6; font-style: italic">Test indicatif, qui ne remplace pas un audit complet.</p>
+</div>
+</section>
+<section id="contact" style="background: #FFFFFF">
+<div style="max-width: 1160px; margin: 0 auto; padding: 88px 24px; display: flex; flex-wrap: wrap; gap: 48px">
+<div style="flex: 1 1 340px; min-width: 0; display: flex; flex-direction: column; gap: 16px">
+<p style="margin: 0; font-size: 14px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; color: #C9401A">Contact</p>
+<h2 style="margin: 0; font-size: 44px; line-height: 1.1; font-weight: 800; color: #062F3A">Parlons de vos besoins</h2>
+<p style="margin: 0; font-size: 17px; line-height: 1.65; color: #4A5A5F">Le premier échange de 30 minutes est gratuit, par téléphone ou en visio. Réponse sous 24 h ouvrées.</p>
+<div style="display: flex; flex-direction: column; gap: 10px; font-size: 16px">
+<span><strong>Téléphone :</strong> <a href="tel:+68987002293" style="color: #1B2A2F">87 00 22 93</a></span>
+<span><strong>E-mail :</strong> auditrh.raromatai@gmail.com</span>
+<span><strong>Adresse :</strong> Apooiti, côté montagne, 98735 Uturoa, Raiatea</span>
+<span><strong>Facebook &amp; Instagram :</strong> @auditrh.raromatai</span>
+</div>
+</div>
+<form style="flex: 1 1 460px; min-width: 0; background: #FFF3E3; border-top: 6px solid #0B7F7A; border-radius: 20px; padding: 32px; display: flex; flex-direction: column; gap: 16px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Nom<input type="text" style="padding: 13px 14px; border: 1px solid #CFC7B8; border-radius: 10px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Entreprise<input type="text" style="padding: 13px 14px; border: 1px solid #CFC7B8; border-radius: 10px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">E-mail<input type="email" style="padding: 13px 14px; border: 1px solid #CFC7B8; border-radius: 10px; background: #FFFFFF"></label>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Téléphone<input type="tel" style="padding: 13px 14px; border: 1px solid #CFC7B8; border-radius: 10px; background: #FFFFFF"></label>
+</div>
+<label style="display: flex; flex-direction: column; gap: 6px; font-size: 14px; font-weight: 600">Votre besoin<textarea rows="4" style="padding: 13px 14px; border: 1px solid #CFC7B8; border-radius: 10px; background: #FFFFFF; resize: vertical"></textarea></label>
+<button type="button" style="align-self: flex-start; border: 0; background: #C9401A; color: #FFFFFF; padding: 15px 28px; border-radius: 999px; font: inherit; font-weight: 600; cursor: pointer; min-height: 48px" class="btn">Envoyer ma demande</button>
+</form>
+</div>
+</section>
+
+<div style="position: fixed; right: 20px; bottom: 20px; z-index: 50; display: flex; align-items: center; gap: 10px">
+
+<button type="button" class="btn" onClick="{{toggleMusic}}" aria-pressed="{{musicPressed}}" aria-label="{{musicLabel}}" style="border: 3px solid #062F3A; background: #FFB627; color: #062F3A; min-height: 52px; padding: 12px 20px; border-radius: 999px; font: inherit; font-weight: 800; font-size: 15px; cursor: pointer; box-shadow: 0 8px 24px rgba(6,47,58,.25)">{{musicText}}</button>
+</div>
+<footer style="background: #062F3A; color: #D5ECEB; border-top: 4px solid #FFB627">
+<div style="max-width: 1160px; margin: 0 auto; padding: 32px 24px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
+<span>© 2026 Audit RH Raromatai — Audit RH &amp; assistance administrative à distance · Raiatea, Polynésie française</span>
+<span>Marie ROBINET, entrepreneur individuel · N° TAHITI 449710 · RCS Papeete 25 2072 A</span>
+</div>
+</footer>
+
+</div>
+</template>
+<script>
+class DCLogic { constructor(){ this.state={}; this.props={}; } setState(p){ this.state=Object.assign({},this.state,p); render(); } }
+
+class Component extends DCLogic {
+  renderVals() {
+    const tab = (this.state && this.state.tab) || 'rh';
+    const mk = (id) => ({
+      selected: tab === id ? 'true' : 'false',
+      pick: () => this.setState({ tab: id }),
+      style: 'border: 0; background: ' + (tab === id ? '#C9401A' : 'transparent') + '; color: ' + (tab === id ? '#FFFFFF' : '#062F3A') + '; padding: 12px 20px; min-height: 44px; border-radius: 12px 12px 0 0; font: inherit; font-size: 16px; font-weight: 600; cursor: pointer'
+    });
+    if (!this.audioRef) this.audioRef = { current: null };
+    const playing = !!(this.state && this.state.playing);
+    const toggleMusic = () => {
+      const el = this.audioRef.current;
+      if (!el) return;
+      if (playing) { el.pause(); this.setState({ playing: false }); }
+      else { el.volume = 0.5; const p = el.play(); if (p && p.catch) p.catch(() => {}); this.setState({ playing: true }); }
+    };
+    const QS = [
+      'Chaque salarié a-t-il un contrat écrit et signé ?',
+      'Vos CDD indiquent-ils un motif et une date de fin ?',
+      'Les déclarations d\'embauche à la CPS sont-elles toutes faites ?',
+      'Les visites médicales sont-elles à jour ?',
+      'Les heures au-delà de 39 h sont-elles payées en heures supplémentaires ?',
+      'Les affichages obligatoires sont-ils en place ?',
+      'Avez-vous un document d\'évaluation des risques (DEvRP) de moins d\'un an ?',
+      'Les protections individuelles sont-elles fournies et portées ?',
+      'Organisez-vous des quarts d\'heure sécurité réguliers ?',
+      'Vos sous-traitants vous ont-ils remis leurs justificatifs (N° TAHITI, CPS, assurance) ?'
+    ];
+    const ans = (this.state && this.state.ans) || {};
+    const btn = (on, good) => 'min-height: 44px; min-width: 64px; padding: 10px 16px; border-radius: 999px; font: inherit; font-weight: 700; cursor: pointer; border: 2px solid ' + (good ? '#0B7F7A' : '#C8102E') + '; background: ' + (on ? (good ? '#0B7F7A' : '#C8102E') : '#FFFFFF') + '; color: ' + (on ? '#FFFFFF' : (good ? '#0B7F7A' : '#C8102E'));
+    const setA = (i, v) => () => { const a = Object.assign({}, (this.state && this.state.ans) || {}); a[i] = v; this.setState({ ans: a }); };
+    const quiz = QS.map((t, i) => ({ n: i + 1, t: t, yes: setA(i, true), no: setA(i, false),
+      yesPressed: ans[i] === true ? 'true' : 'false', noPressed: ans[i] === false ? 'true' : 'false',
+      yesStyle: btn(ans[i] === true, true), noStyle: btn(ans[i] === false, false) }));
+    const count = Object.keys(ans).length;
+    const score = Object.keys(ans).filter(k => ans[k] === true).length;
+    const cols = ['#C9401A', '#0B7F7A', '#C8102E', '#0B7F7A', '#C9401A', '#C8102E'];
+    return {
+      audioRef: this.audioRef, toggleMusic, musicPressed: playing ? 'true' : 'false',
+      musicText: playing ? '❚❚  Couper la musique' : '♪  Ambiance des îles',
+      musicLabel: playing ? 'Couper la musique' : 'Lancer la musique d\'ambiance',
+      tabRh: mk('rh'), tabGe: mk('ge'), tabSe: mk('se'), tabEx: mk('ex'), showRh: tab === 'rh', showGe: tab === 'ge', showSe: tab === 'se', showEx: tab === 'ex',
+      quiz: quiz, quizScore: score, quizCount: count, quizDone: count === QS.length, quizNotDone: count < QS.length,
+      quizMsg: count < QS.length ? '' : (score >= 9 ? 'Bravo, votre entreprise semble bien organisée. Un audit rapide peut confirmer que tout est à jour.' : (score >= 6 ? 'Plusieurs points sont à améliorer. Un audit social vous donnera un plan d\'action clair et priorisé.' : 'Attention : votre entreprise est exposée à des risques importants (contrôle, accident, contentieux). Parlons-en rapidement.')),
+      quizColor: score >= 9 ? '#0B7F7A' : (score >= 6 ? '#FFB627' : '#C8102E'),
+      gains: [
+        'Moins de paperasse, plus de temps pour vos chantiers et vos clients',
+        'Des dossiers du personnel à jour et conformes',
+        'Une vision claire de votre trésorerie chaque mois',
+        'Une seule interlocutrice, joignable et réactive'
+      ],
+      services: [
+        { n: '01', titre: 'Audit RH', texte: 'Un état des lieux complet : contrats, dossiers du personnel, registres, affichages obligatoires, organisation. Vous recevez un rapport clair avec les points à corriger, par ordre de priorité.' },
+        { n: '02', titre: 'Gestion du personnel', texte: 'Dossiers salariés, déclarations d\'embauche à la CPS, registre du personnel, suivi des contrats, périodes d\'essai, congés et visites médicales.' },
+        { n: '03', titre: 'Gestion de la paie', texte: 'Bulletins de paie multi-conventions sur Silae, ACD ou Sage : hôtellerie, commerce, BTP, transport, agriculture, médical… Conformes et à l\'heure, chaque mois.' },
+        { n: '04', titre: 'Recrutement clé en main', texte: 'Recherche de candidats, tri des CV, entretiens menés par mes soins, puis remise d\'un dossier complet et clair des meilleurs profils. Vous n\'avez plus qu\'à choisir.' },
+        { n: '05', titre: 'Suivi de trésorerie', texte: 'Tableau de trésorerie, prévisionnel sur 3 à 12 mois, échéancier fournisseurs, relances des factures clients impayées.' },
+        { n: '06', titre: 'Gestion d\'entreprise', texte: 'Tableaux de bord, suivi des devis et factures, courriers, classement numérique, démarches auprès de la CPS, de la DICP et du SEFI.' }
+      ].map((x, i) => ({ ...x, color: cols[i] })),
+      etapes: [
+        { n: '1', titre: 'Échange gratuit', texte: '30 minutes au téléphone ou en visio pour comprendre votre entreprise et vos priorités.' },
+        { n: '2', titre: 'Proposition claire', texte: 'Un devis précis : missions, volume d\'heures, prix. Pas de surprise.' },
+        { n: '3', titre: 'Travail à distance', texte: 'Échange de documents sécurisé, accès partagés, je m\'occupe des tâches convenues.' },
+        { n: '4', titre: 'Point mensuel', texte: 'Un bilan chaque mois : ce qui a été fait, les échéances à venir, les alertes.' }
+      ],
+      atouts: [
+        { titre: 'Expérience locale', texte: 'Les règles, organismes et usages de Polynésie.' },
+        { titre: 'Confidentialité', texte: 'Vos données restent protégées et ne sont jamais partagées.' },
+        { titre: 'Toutes les îles', texte: 'Tahiti, Raiatea, Bora Bora, Moorea… tout se fait à distance.' },
+        { titre: 'Souplesse', texte: 'Quelques heures par mois ou davantage, selon la saison.' }
+      ]
+    };
+  }
+}
+
+const comp = new Component();
+comp.audioRef = { current: document.getElementById('musique') };
+const app = document.getElementById('app'), tpl = document.getElementById('tpl');
+function look(path, scope){ path=path.trim(); if(path==='true')return true; if(path==='false')return false; let v=scope; for(const k of path.split('.')){ if(v==null)return undefined; v=v[k]; } return v; }
+function fill(str, scope){ return str.replace(/\{\{([^}]+)\}\}/g,(m,p)=>{ const v=look(p,scope); return v==null?'':String(v); }); }
+function walk(node, scope){
+  for (const child of Array.from(node.childNodes)) {
+    if (child.nodeType===3) { if (child.nodeValue.includes('{{')) child.nodeValue=fill(child.nodeValue,scope); continue; }
+    if (child.nodeType!==1) continue;
+    const tag=child.tagName.toLowerCase();
+    if (tag==='sc-for') {
+      const list=look(child.getAttribute('list').replace(/[{}]/g,''),scope)||[]; const as=child.getAttribute('as');
+      for (const item of list) { const f=document.createDocumentFragment(); for (const c of child.childNodes) f.appendChild(c.cloneNode(true)); walk(f,Object.assign(Object.create(scope),{[as]:item})); node.insertBefore(f,child); }
+      child.remove(); continue;
+    }
+    if (tag==='sc-if') {
+      const ok=look(child.getAttribute('value').replace(/[{}]/g,''),scope);
+      if (ok) { const f=document.createDocumentFragment(); while(child.firstChild) f.appendChild(child.firstChild); walk(f,scope); node.insertBefore(f,child); }
+      child.remove(); continue;
+    }
+    for (const a of Array.from(child.attributes)) {
+      if (!a.value.includes('{{')) continue;
+      if (a.name==='onclick') { const fn=look(a.value.replace(/[{}]/g,''),scope); child.removeAttribute(a.name); if (typeof fn==='function') child.addEventListener('click',fn); continue; }
+      if (a.name==='ref') { child.removeAttribute('ref'); continue; }
+      child.setAttribute(a.name, fill(a.value,scope));
+    }
+    walk(child,scope);
+  }
+}
+function render(){
+  const saved=Array.from(app.querySelectorAll('input,textarea')).map(e=>e.value);
+  const f=tpl.content.cloneNode(true); walk(f, comp.renderVals()); app.replaceChildren(f);
+  Array.from(app.querySelectorAll('input,textarea')).forEach((e,i)=>{ if(saved[i]!==undefined) e.value=saved[i]; });
+  const btn=Array.from(app.querySelectorAll('form button')).find(b=>/Envoyer/.test(b.textContent));
+  if (btn) btn.addEventListener('click',()=>{
+    const f=btn.closest('form'); const v=Array.from(f.querySelectorAll('input,textarea')).map(e=>e.value.trim());
+    const [nom,ent,mail,tel,besoin]=v;
+    const corps='Nom : '+nom+'\nEntreprise : '+ent+'\nE-mail : '+mail+'\nTéléphone : '+tel+'\n\n'+besoin;
+    location.href='mailto:auditrh.raromatai@gmail.com?subject='+encodeURIComponent('Demande depuis le site - '+(ent||nom))+'&body='+encodeURIComponent(corps);
+  });
+}
+render();
+</script>
+</body>
+</html>
