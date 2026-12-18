@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex">
+<title>Couverture</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden}
+body{font-family:Inter,system-ui,sans-serif;background:#12343B;color:#fff;display:flex}
+.card{flex:1;display:grid;grid-template-columns:1.1fr 1fr;align-items:center;gap:24px;padding:40px 56px;position:relative;overflow:hidden}
+.card:before{content:"";position:absolute;right:-120px;top:-120px;width:420px;height:420px;border-radius:50%;background:#1E4A52}
+.card:after{content:"";position:absolute;left:-80px;bottom:-140px;width:300px;height:300px;border-radius:50%;background:#0F2C32}
+.txt{position:relative;z-index:1}
+.tag{display:inline-block;background:#C9401A;color:#fff;font-weight:800;font-size:15px;letter-spacing:.08em;text-transform:uppercase;padding:8px 14px;border-radius:8px}
+h1{font-family:Georgia,"DM Serif Display",serif;font-weight:400;font-size:64px;line-height:1.05;margin:18px 0 10px}
+.sub{font-size:20px;color:#CFE3E5;margin:0 0 22px}
+.price{display:flex;align-items:baseline;gap:14px}
+.price b{font-size:44px;color:#FFB627}
+.price s{font-size:22px;color:#9FB8BC}
+.foot{margin-top:18px;font-size:15px;color:#9FB8BC}
+.sheet{position:relative;z-index:1;justify-self:center;width:360px;height:300px;background:#fff;border-radius:16px;box-shadow:0 24px 50px rgba(0,0,0,.35);overflow:hidden;transform:rotate(-3deg)}
+.bar{height:38px;background:#107C41;display:flex;align-items:center;gap:8px;padding:0 14px}
+.bar i{width:10px;height:10px;border-radius:50%;background:#fff;opacity:.8}
+.bar span{color:#fff;font-weight:700;font-size:15px;margin-left:6px}
+table{border-collapse:collapse;width:100%;font-size:13px;color:#12343B}
+td{border:1px solid #E2E8EA;padding:7px 8px;height:16px}
+tr:first-child td{background:#E8F3EC;font-weight:700}
+td.y{background:#FFF6D6}
+.ico{position:absolute;right:-26px;bottom:-26px;width:120px;height:120px;border-radius:50%;background:#FFB627;display:flex;align-items:center;justify-content:center;z-index:2;box-shadow:0 10px 24px rgba(0,0,0,.25)}
+.ico svg{width:64px;height:64px;stroke:#12343B;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+.wrap{position:relative;justify-self:center}
+</style>
+</head>
+<body>
+<div class="card">
+  <div class="txt">
+    <span class="tag">Édition 2027 · Excel</span>
+    <h1 id="t"></h1>
+    <p class="sub" id="s"></p>
+    <div class="price"><b>34,30 €</b><s>49 €</s></div>
+    <div class="foot">Offre de lancement jusqu'au 15 janvier 2027 · Toutes monnaies</div>
+  </div>
+  <div class="wrap">
+    <div class="sheet">
+      <div class="bar"><i></i><i></i><i></i><span id="f"></span></div>
+      <table id="g"></table>
+    </div>
+    <div class="ico" id="i"></div>
+  </div>
+</div>
+<script>
+const P={
+ btp:{t:"Pack BTP",s:"9 classeurs pour le bâtiment et les travaux publics",f:"Devis BTP",rows:[["Poste","Qté","P.U.","Total"],["Maçonnerie","12","","" ],["Charpente","4","",""],["Main-d'œuvre","38","",""]],
+  i:'<path d="M3 20h18"/><path d="M5 20V10l7-5 7 5v10"/><path d="M9 20v-6h6v6"/>'},
+ restauration:{t:"Pack Restauration",s:"6 classeurs pour restaurants, snacks et roulottes",f:"Caisse journalière",rows:[["Jour","Ventes","Achats","Marge"],["Lundi","","",""],["Mardi","","",""],["Mercredi","","",""]],
+  i:'<path d="M7 3v8a2 2 0 0 0 2 2v8"/><path d="M5 3v5M9 3v5"/><path d="M17 3c-2 2-2 6 0 8v10"/>'},
+ hebergement:{t:"Pack Hébergement",s:"5 classeurs pour pensions de famille et bungalows",f:"Réservations",rows:[["Chambre","Arrivée","Nuits","Total"],["Bungalow 1","","",""],["Bungalow 2","","",""],["Suite","","",""]],
+  i:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-5h4v5"/>'},
+ patentes:{t:"Pack Patentés",s:"Classeurs pour travailleurs indépendants à la patente",f:"Recettes et dépenses",rows:[["Date","Libellé","Recette","Dépense"],["","","",""],["","","",""],["","","",""]],
+  i:'<rect x="3" y="7" width="18" height="13" rx="2"/><path d="M8 7V5a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v2"/><path d="M3 13h18"/>'},
+ rh:{t:"Pack RH indépendant",s:"7 classeurs pour consultants RH et assistance à distance",f:"Clients et missions",rows:[["Client","Mission","Heures","Honoraires"],["","","",""],["","","",""],["","","",""]],
+  i:'<circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><circle cx="17" cy="9" r="2.5"/><path d="M15.5 14.2c2.9.4 5.5 2.7 5.5 5.8"/>'}
+};
+const k=(new URLSearchParams(location.search).get('p'))||'btp', d=P[k];
+document.getElementById('t').textContent=d.t;
+document.getElementById('s').textContent=d.s;
+document.getElementById('f').textContent=d.f;
+document.getElementById('i').innerHTML='<svg viewBox="0 0 24 24">'+d.i+'</svg>';
+document.getElementById('g').innerHTML=d.rows.map((r,ri)=>'<tr>'+r.map((c,ci)=>'<td'+(ri>0&&ci>0?' class="y"':'')+'>'+c+'</td>').join('')+'</tr>').join('')+'<tr><td>Total</td><td></td><td></td><td class="y"></td></tr>';
+</script>
+</body>
+</html>
